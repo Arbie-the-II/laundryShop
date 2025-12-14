@@ -1,0 +1,56 @@
+/* Admin common UI styles */
+:root{
+  --bg:#f8f9fa; --card:#fff; --primary:#007bff; --success:#28a745; --danger:#dc3545; --muted:#6c757d;
+}
+html,body{height:100%;}
+body{font-family: Arial, sans-serif; margin:0; padding:12px; background-color:var(--bg);}
+.main-container{width:100%; max-width:1100px; margin:0 auto; padding:12px;}
+.card{background:var(--card); padding:24px; border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); margin-bottom:20px}
+.header{display:flex; justify-content:space-between; align-items:center; gap:16px}
+.h-title{margin:0; color:#343a40; font-size:1.4rem}
+.actions{display:flex; gap:8px; align-items:center}
+.button-link{display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:6px; text-decoration:none; color:#fff; background:var(--success)}
+.button-link.tertiary{background:#6c757d}
+.button-link.info{background:#17a2b8}
+.table-responsive{width:100%; overflow-x:auto}
+table{width:100%; border-collapse:collapse; background:#fff}
+th,td{padding:12px; border:1px solid #e9ecef; text-align:left;}
+th{background:#f4f6f9; color:#343a40}
+tr:nth-child(even){background:#fbfbfb}
+.action-link{color:var(--primary); text-decoration:none}
+.delete-link{color:var(--danger); text-decoration:none}
+.disabled-delete{color:var(--muted); pointer-events:none}
+/* role badges */
+.role-badge{display:inline-block;padding:6px 10px;border-radius:6px;color:#fff;font-weight:600}
+.role-badge.admin{background:var(--danger)}
+.role-badge.staff{background:#17a2b8}
+/* buttons */
+.action-button, input.action-button, button.action-button, input[type="button"].action-button, input[type="submit"].action-button{display:inline-flex;align-items:center;justify-content:center; padding:6px 10px;border-radius:6px;background:var(--primary);color:#fff; border:none; min-width:92px; height:36px}
+.action-button:hover{background:#0056b3}
+.btn-fixed{min-width:92px; height:36px}
+.action-buttonTwo-submit{background:var(--danger)}
+.action-buttonTwo-submit:hover{background:#a71d2a}
+.resend-button{background:var(--success)}
+.resend-button:hover{background:#218838}
+.resend-button:disabled{background:#9fd9a9; color:#fff; pointer-events:none}
+/* form controls */
+.form-control, input[type="text"], input[type="password"], input[type="email"], select { display:block; width:100%; padding:8px 10px; border:1px solid #ced4da; border-radius:6px; box-sizing:border-box; }
+.form-actions{display:flex; gap:8px; align-items:center;}
+/* status alerts */
+.status-alert{padding:8px 12px;border-radius:6px;margin-bottom:12px; font-weight:600}
+.status-alert.success{background:#e6f4ea;color:var(--success); border:1px solid #c7eed1}
+.status-alert.error{background:#fdecea;color:var(--danger); color:var(--danger); border:1px solid #f6cac7}
+/* small screens */
+@media (max-width:768px){
+  .card{padding:16px}
+  th,td{padding:8px}
+  .action-button{min-width:72px}
+}
+
+/* Toast notifications */
+.toast-container{position:fixed; right:12px; top:12px; z-index:9999; display:flex; flex-direction:column; gap:8px;}
+.toast{min-width:240px; border-radius:6px; padding:10px 14px; color:#fff; font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,0.12);}
+.toast.success{background:#28a745}
+.toast.error{background:#dc3545}
+.toast.info{background:#17a2b8}
+.toast.fade-out{opacity:0; transform:translateY(-8px); transition:opacity .25s ease, transform .25s ease}
